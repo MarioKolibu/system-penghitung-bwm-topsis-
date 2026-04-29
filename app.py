@@ -2,15 +2,11 @@ import streamlit as st
 
 st.set_page_config(page_title="NBA Decision System", layout="wide")
 
-# =========================
-# TITLE
-# =========================
+
 st.title("🏀 NBA Team Ranking System")
 st.markdown("### Decision Support System using **BWM & TOPSIS**")
 
-# =========================
-# INTRODUCTION
-# =========================
+
 st.markdown("""
 This system is developed to assist in evaluating and ranking NBA basketball teams 
 based on multiple performance criteria using decision-making methods.
@@ -21,9 +17,7 @@ The system applies:
 
 """)
 
-# =========================
-# OBJECTIVE
-# =========================
+
 st.subheader("🎯 Objective")
 st.markdown("""
 The objective of this system is to:
@@ -32,9 +26,7 @@ The objective of this system is to:
 - Rank NBA teams objectively using multi-criteria decision-making methods
 """)
 
-# =========================
-# CRITERIA
-# =========================
+
 st.subheader("📊 Criteria Used")
 st.markdown("""
 The evaluation is based on the following criteria:
@@ -51,9 +43,7 @@ Note:
 - All criteria are **benefit**, except **TOV**, which is a **cost criterion**
 """)
 
-# =========================
-# WORKFLOW
-# =========================
+
 st.subheader("⚙️ System Workflow")
 st.markdown("""
 1. Upload raw dataset (CSV/Excel)  
@@ -64,9 +54,7 @@ st.markdown("""
 
 """)
 
-# =========================
-# METHODS EXPLANATION
-# =========================
+
 st.subheader("🧠 Methods Overview")
 
 st.markdown("""
@@ -82,9 +70,7 @@ Ranks alternatives based on:
 The best alternative is the one closest to the ideal solution and farthest from the negative solution.
 """)
 
-# =========================
-# NOTE
-# =========================
+
 st.info("""
 💡 This system supports raw data input and performs automatic preprocessing 
 such as data cleaning, normalization, and column selection before analysis.
